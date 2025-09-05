@@ -1,0 +1,10 @@
+@{
+    ViewData["Title"] = "Not Authenticated";
+}
+<div class="alert alert-warning">
+    <h4 class="alert-heading">Hold up! 🔒</h4>
+    <p>You need to be logged in to view that page.</p>
+    <hr />
+    <a class="btn btn-primary me-2" asp-controller="Auth" asp-action="Login">Login</a>
+    <a class="btn btn-outline-secondary" asp-controller="Auth" asp-action="Register">Register</a>
+</div>
